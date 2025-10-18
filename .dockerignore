@@ -1,0 +1,12 @@
+.git
+node_modules
+vendor
+storage/framework/cache
+storage/framework/sessions
+storage/framework/views
+npm-debug.log
+yarn.lock
+.gitignore
+Dockerfile
+.dockerignore
+public/build
